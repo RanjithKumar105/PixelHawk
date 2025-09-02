@@ -5,7 +5,7 @@ import random
 # Webcam
 video = cv2.VideoCapture(0)
 
-# Extended class list (MobileNetSSD + custom names for better clarity)
+# Extended class list (MobileNetSSD + custom names for better clarity.)
 CLASSES = ["background", "aeroplane", "bicycle", "bird", "boat",
            "bottle", "bus", "car", "cat", "chair", "cow", "diningtable",
            "dog", "horse", "motorbike", "person", "pottedplant", "sheep",
